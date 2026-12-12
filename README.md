@@ -13,7 +13,6 @@
 - **Объём:** 6 607 записей, 20 признаков
 - **Ключевые признаки:** `Hours_Studied`, `Attendance`, `Previous_Scores`, `Exam_Score`, а также категориальные (`Parental_Involvement`, `Motivation_Level`, `School_Type` и др.)
 
-Файл `StudentPerformanceFactors.csv` в репозиторий не включён. Скачайте его с Kaggle и положите в папку `data/`.
 
 ## Что делает проект
 
